@@ -1,1 +1,1 @@
-Database schemas
+![database schemas](https://github.com/MattKleinsmith/auth-me/raw/dev/backend/airbnb_dbdiagram.png)
