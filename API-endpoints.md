@@ -1,1 +1,1 @@
-[API endpoints](https://github.com/MattKleinsmith/auth-me/tree/dev/backend#readme)
+[API endpoints](https://github.com/MattKleinsmith/auth-me/tree/dev/backend#api-documentation)
